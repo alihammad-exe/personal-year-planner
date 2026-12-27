@@ -1,8 +1,72 @@
+<div align="center">
+
 # Year Planner
 
-Hey! I'm **Ali Hammad** (`@alihammad-exe`), and this is **Year Planner** (`com.agon.app`) — an offline-first Android planning app I built using Kotlin and Jetpack Compose.
+<p>
+  <a href="https://github.com/alihammad-exe/personal-year-planner/releases/latest">
+    <img src="https://img.shields.io/badge/RELEASE-v1.0.5-0078D4?style=for-the-badge" alt="Release v1.0.5" />
+  </a>
+  <img src="https://img.shields.io/badge/ANDROID-7.0%2B%20(API%2024%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
+  <img src="https://img.shields.io/badge/KOTLIN-JETPACK%20COMPOSE-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin Jetpack Compose" />
+  <img src="https://img.shields.io/badge/STORAGE-OFFLINE%20%2B%20MARKDOWN-2E7D32?style=for-the-badge&logo=markdown&logoColor=white" alt="Offline-First + Markdown" />
+</p>
 
-Most planner apps either try to do way too much or lock all your data inside a proprietary cloud database. I wanted something calm, fast, and structured around how a real year actually unfolds: **big annual goals -> monthly milestones -> daily tasks**, with everything backed by plain Markdown files on your phone.
+<p>
+  <a href="https://github.com/alihammad-exe/personal-year-planner/releases/latest">
+    <img src="https://img.shields.io/badge/APK-Download%20Latest-1B5E20?style=for-the-badge&logo=android&logoColor=white" alt="Download Latest APK" />
+  </a>
+  <a href="https://alihammad-exe.github.io/">
+    <img src="https://img.shields.io/badge/MAKER-Ali%20Hammad-111827?style=for-the-badge" alt="Maker: Ali Hammad" />
+  </a>
+</p>
+
+<p>
+  An offline-first Android year planner built with Kotlin and Jetpack Compose — designed around plain Markdown files you actually own.
+</p>
+
+</div>
+
+---
+
+Hey! I'm **[Ali Hammad](https://alihammad-exe.github.io/)**, and this is **Year Planner** (`com.agon.app`).
+
+Most planner apps either try to do way too much or lock all your data inside a proprietary cloud database. I wanted something calm, fast, and structured around how a real year actually unfolds: **big annual goals -> monthly milestones -> daily tasks**, with everything backed by plain Markdown files right on your phone.
+
+---
+
+## App Preview
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/calendar-light.jpg" width="210" alt="Calendar Light Theme" /><br />
+        <sub><b>Calendar (Light — Calm)</b></sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/calendar-dark.jpg" width="210" alt="Calendar Dark Theme" /><br />
+        <sub><b>Calendar (Dark — Midnight)</b></sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/plans.jpg" width="210" alt="Plans Tab" /><br />
+        <sub><b>Plans & Twelve Months</b></sub>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
+        <img src="docs/screenshots/progress.jpg" width="210" alt="Progress Tab" /><br />
+        <sub><b>Progress & History</b></sub>
+      </td>
+      <td align="center">
+        <img src="docs/screenshots/about.jpg" width="210" alt="About & Data Tab" /><br />
+        <sub><b>About, Sync & Backups</b></sub>
+      </td>
+      <td align="center">
+        <sub><b>100% Offline-First</b><br />No ads. No accounts.<br />Your plans stay on your device as Markdown files.</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
@@ -26,10 +90,13 @@ Year Planner is built around a simple top-down flow so you don't lose sight of *
 5. **Periods (`2027`, `2027-01`, `2027-W01`)** — Year, month, and week pages where you can write a focus and reflection notes. When a period ends, `Maintenance` / `Progress` freezes a snapshot of how many tasks and milestones were completed.
 
 ### The 4 Main Tabs
-- **Calendar** — Your home base. Supports **Year**, **Month**, **Week**, and **Day** views. If you leave the app for more than 10 minutes, it automatically brings you back to the Calendar on your next visit (unless you're in the middle of editing something).
-- **Plans** — Browse and manage your Workspaces, Goals, Milestones, and Tasks in structured lists.
-- **Progress** — See how your goals, milestones, and closed periods are actually tracking over time.
-- **About** — Houses the built-in **Guide**, **Data & Backups** (ZIP export/import + folder linking), **Archive**, and **Files** (an in-app viewer for the underlying Markdown files).
+
+| Tab | What It Does | Preview |
+| :--- | :--- | :---: |
+| **Calendar** | Your home base with **Year**, **Month**, **Week**, and **Day** views. If you leave the app for more than 10 minutes, it automatically brings you back to the Calendar on your next visit (unless you're mid-edit). | <img src="docs/screenshots/calendar-dark.jpg" width="120" alt="Calendar" /> |
+| **Plans** | Browse and manage your Workspaces, Goals, Milestones, and Tasks, plus jump across the twelve-month overview. | <img src="docs/screenshots/plans.jpg" width="120" alt="Plans" /> |
+| **Progress** | Track completion percentages, overdue counts, the last eight weeks bar chart, and frozen end-of-period history. | <img src="docs/screenshots/progress.jpg" width="120" alt="Progress" /> |
+| **About** | Switch between **Light – Calm** and **Dark – Midnight**, set Monday/Sunday week start, toggle daily reminders, and open **Data & backups**, **Markdown files**, **Archive**, or **Workspaces**. | <img src="docs/screenshots/about.jpg" width="120" alt="About" /> |
 
 ---
 
@@ -37,9 +104,9 @@ Year Planner is built around a simple top-down flow so you don't lose sight of *
 
 - **Keep Workspaces focused:** Don't dump every single part of your life into one workspace. Having 2–3 clear workspaces keeps your Calendar color-coded and readable.
 - **Link Tasks -> Milestones -> Goals:** You *can* create standalone tasks, but linking them lets the app automatically roll up completion state and keep your Progress view meaningful.
-- **Use Folder Sync (Optional, Super Useful):** In **About -> Data**, you can link a folder on your device via Android's Storage Access Framework (SAF). Because every item is stored as a `.md` file with YAML front-matter, you can open or edit your planner folder in **Obsidian**, a text editor, or sync it with Syncthing/Drive—and the app will sync changes both ways.
-- **Export a ZIP Backup Occasionally:** Even though everything lives offline in Room + local Markdown files, **Data -> Backups** lets you export a full ZIP snapshot of your workspaces anytime.
-- **Turn on Reminders:** Grant notification permission (`POST_NOTIFICATIONS`) if you want daily check-in reminders and timed task alerts.
+- **Use Folder Sync (Optional, Super Useful):** In **About -> Data and backups**, you can link a folder on your device via Android's Storage Access Framework (SAF). Because every item is stored as a `.md` file with YAML front-matter, you can open or edit your planner folder in **Obsidian**, a text editor, or sync it with Syncthing/Drive—and the app will sync changes both ways.
+- **Export a ZIP Backup Occasionally:** Even though everything lives offline in Room + local Markdown files, **Data and backups** lets you export a full ZIP snapshot of your workspaces anytime.
+- **Turn on Reminders:** Grant notification permission (`POST_NOTIFICATIONS`) if you want daily summary reminders and timed task alerts.
 
 ---
 
@@ -108,5 +175,5 @@ gradle assembleDebug
 
 ## Maker
 
-Made by **Ali Hammad** ([@alihammad-exe](https://github.com/alihammad-exe)).  
+Made by **[Ali Hammad](https://alihammad-exe.github.io/)** ([@alihammad-exe](https://github.com/alihammad-exe)).  
 If you find a bug, have an idea, or want to fork it and make it your own, feel free to open an issue or pull request!
