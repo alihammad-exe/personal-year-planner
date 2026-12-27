@@ -9,6 +9,9 @@
   <img src="https://img.shields.io/badge/ANDROID-7.0%2B%20(API%2024%2B)-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 7.0+" />
   <img src="https://img.shields.io/badge/KOTLIN-JETPACK%20COMPOSE-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin Jetpack Compose" />
   <img src="https://img.shields.io/badge/STORAGE-OFFLINE%20%2B%20MARKDOWN-2E7D32?style=for-the-badge&logo=markdown&logoColor=white" alt="Offline-First + Markdown" />
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/LICENSE-MIT-65A30D?style=for-the-badge" alt="MIT License" />
+  </a>
 </p>
 
 <p>
@@ -173,7 +176,9 @@ gradle assembleDebug
 
 ---
 
-## Maker
+## Maker & License
 
 Made by **[Ali Hammad](https://alihammad-exe.github.io/)** ([@alihammad-exe](https://github.com/alihammad-exe)).  
 If you find a bug, have an idea, or want to fork it and make it your own, feel free to open an issue or pull request!
+
+Licensed under the [MIT License](LICENSE).
