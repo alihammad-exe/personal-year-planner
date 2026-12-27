@@ -1,21 +1,44 @@
-# Security Policy
+# Security Policy — Year Planner
+
+**Current Version:** v1.0.6  
+**Developer:** Ali Hammad
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Security updates and fixes are primarily provided for the latest release of Year Planner.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+| Version | Support |
+|---|---|
+| Latest release | Supported |
+| Older releases | Not guaranteed |
+
+## Data Privacy & Security
+
+- Year Planner follows an offline-first approach. Your planning data is stored locally on your device.
+- No account registration is required.
+- The application does not operate its own cloud service for storing personal planning data.
+- Exported backups and Markdown files may contain personal information. Keep them in secure locations.
+- Users are responsible for securing their devices and exported backups.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+If you discover a security vulnerability or potential security issue, please report it directly to:
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+**Email:** mirza.ali.hammad.9@gmail.com
+
+Please include:
+- A brief description of the issue.
+- The affected application version.
+- Steps to reproduce the vulnerability, if possible.
+
+Please allow reasonable time for investigation before publicly disclosing vulnerabilities.
+
+## Official Repository
+
+Download Year Planner exclusively from the official GitHub repository:
+
+https://github.com/alihammad-exe/personal-year-planner
+
+---
+
+**Year Planner — Your Year. Your Plans. Your Data.**
